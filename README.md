@@ -2,5 +2,5 @@
 
 Demo Site : https://portfolio-home-ui.vercel.app/
 
-<img src="images/home.png" alt="Demo Image">
+<img src="images/portfolio_UI.png" alt="Demo Image">
 
