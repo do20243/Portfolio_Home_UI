@@ -1,2 +1,6 @@
 # Portfolio_Home_UI
-Task-2
+
+Demo Site : https://portfolio-home-ui.vercel.app/
+
+<img src="images/home.png" alt="Demo Image">
+
